@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Morning Voice - 音声読み上げアプリ">
+    <title>Morning Voice</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4a90e2">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌅 Morning Voice</h1>
+            <p class="subtitle">テキストを音声で読み上げます</p>
+        </header>
+        
+        <main>
+            <div class="input-section">
+                <label for="text-input">テキストを入力してください</label>
+                <textarea 
+                    id="text-input" 
+                    placeholder="ここに文章を入力してください..."
+                    rows="10"
+                ></textarea>
+            </div>
+            
+            <div class="controls">
+                <button id="speak-btn" class="btn btn-primary">
+                    <span class="btn-icon">🔊</span>
+                    読み上げる
+                </button>
+                <button id="stop-btn" class="btn btn-secondary">
+                    <span class="btn-icon">⏹</span>
+                    停止
+                </button>
+                <button id="clear-btn" class="btn btn-secondary">
+                    <span class="btn-icon">🗑</span>
+                    クリア
+                </button>
+            </div>
+            
+            <div class="status" id="status"></div>
+        </main>
+        
+        <footer>
+            <p>Web Speech APIを使用しています</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

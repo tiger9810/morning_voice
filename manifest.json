@@ -1,0 +1,41 @@
+{
+  "name": "Morning Voice",
+  "short_name": "Morning Voice",
+  "description": "テキストを音声で読み上げるアプリ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#4a90e2",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Cpath fill='%23667eea' d='M96 16C50.4 16 16 50.4 16 96s34.4 80 80 80 80-34.4 80-80S141.6 16 96 16zm0 144c-35.3 0-64-28.7-64-64S60.7 32 96 32s64 28.7 64 64-28.7 64-64 64z'/%3E%3Cpath fill='%23667eea' d='M96 48c-26.5 0-48 21.5-48 48s21.5 48 48 48 48-21.5 48-48-21.5-48-48-48zm0 80c-17.7 0-32-14.3-32-32s14.3-32 32-32 32 14.3 32 32-14.3 32-32 32z'/%3E%3Cpath fill='%23764ba2' d='M96 64c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32zm0 48c-8.8 0-16-7.2-16-16s7.2-16 16-16 16 7.2 16 16-7.2 16-16 16z'/%3E%3Cpath fill='%23764ba2' d='M72 96h48v8H72z'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='%23667eea' d='M256 32C114.6 32 0 146.6 0 288s114.6 256 256 256 256-114.6 256-256S397.4 32 256 32zm0 448c-106 0-192-86-192-192S150 96 256 96s192 86 192 192-86 192-192 192z'/%3E%3Cpath fill='%23764ba2' d='M256 128c-88.4 0-160 71.6-160 160s71.6 160 160 160 160-71.6 160-160S344.4 128 256 128zm0 288c-70.7 0-128-57.3-128-128S185.3 160 256 160s128 57.3 128 128-57.3 128-128 128z'/%3E%3Cpath fill='%23764ba2' d='M192 256h128v32H192z'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "読み上げ開始",
+      "short_name": "読み上げ",
+      "description": "テキストを読み上げます",
+      "url": "/?action=speak",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23667eea' d='M8 5v14l11-7z'/%3E%3C/svg%3E",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
+
